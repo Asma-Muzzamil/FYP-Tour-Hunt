@@ -1,0 +1,13 @@
+.spaceBetween {
+    display: flex;
+    justify-content: space-between;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+}
+
+.logo {
+    color: cyan;
+}

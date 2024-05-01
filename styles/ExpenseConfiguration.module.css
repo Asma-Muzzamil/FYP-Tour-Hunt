@@ -1,0 +1,11 @@
+.buttonContainer{
+    display: flex;
+    align-items: center;
+    width: 50%;
+    padding-top: 20px;
+    justify-content: space-between;
+  }
+  .center{
+    display: flex;
+    justify-content: center;
+  }
